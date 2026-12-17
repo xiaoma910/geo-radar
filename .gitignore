@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.json
+*.csv
+*.tsv
+*.zip
+.env*
+data/
+private/
+GEO-Radar*.html
